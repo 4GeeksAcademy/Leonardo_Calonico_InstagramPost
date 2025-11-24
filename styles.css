@@ -1,0 +1,70 @@
+body {
+    display: flex;
+    justify-content: center;
+    background: black;
+
+}
+
+.post {
+    margin: 15px, 15px, 0px, 15px;
+    background: white;
+    height: 650px;
+    width: 510px;
+    display: flex;
+    flex-direction: column;
+
+}
+.post-header {
+    display: flex;
+    margin: 1px;
+    height: 58px;
+    width: 510px;
+}
+.icon-html {
+    font-size: 28px;
+    margin: 5px;
+    padding: 3px;
+}
+.html {
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 8px;
+    margin-bottom: 5px;
+}
+.box {
+    margin-top: 3px;
+    width: 346px;
+
+}
+.icon-ellipsis{
+    font-size: 32px;
+    padding-right: 7px;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 5px;
+}
+.post-img{
+    display: flex;
+    flex-direction: column;
+    width: 510px;
+    height: 650px;
+    margin-bottom: 20px;
+}
+.post-icons {
+display: flex;
+font-size: 32px;
+gap: 12px;
+padding: 5px;
+margin-top: 10px;
+margin-left: 10px;
+}
+.fa-bookmark {
+    margin-left: 65%;
+}
+.post-text{
+margin-top: 20px;
+margin-left: 10px;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 16px;
+padding: 5px;
+}
